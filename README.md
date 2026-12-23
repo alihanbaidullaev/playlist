@@ -3,7 +3,7 @@
 ## 1. What the program does
 This project implements the core of a music application in Java using encapsulation and object relationships. It includes an immutable `Artist` class, a `Song` class that tracks plays and likes with strict validation, and a `Playlist` class backed by a fixed-size array. Bad input never crashes the program; invalid values fall back to safe defaults such as `"Unknown artist"`, `"Untitled"`, or `0`. A single `Song` object can be shared across multiple playlists while keeping a single source of truth for its play and like counts.
 
-![UML Class Diagram](docs/classes.png)
+![UML Class Diagram](docs/classes.png.jpeg)
 
 ## 2. How to compile and run:
 javac -d out src/*.java
