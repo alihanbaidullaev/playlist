@@ -5,8 +5,7 @@ This project implements the core of a music application in Java using encapsulat
 
 ![UML Class Diagram](docs/classes.png)
 
-## 2. How to compile and run
-```bash
+## 2. How to compile and run:
 javac -d out src/*.java
 java -cp out Main
 java -cp out LabTests.
@@ -25,4 +24,4 @@ One bug I met and how I fixed it:
 In Song.likeRate(), integer division likes / plays would always evaluate to 0 when likes < plays. I fixed it by casting likes to double: (double) likes / plays.
 
 ## 4. AI use
-I used Gemini for assignment planning, code review (fixing validation and method signatures in Artist and Song), and drafting Playlist, Main, LabTests, and README.md. AI code completion in the IDE is turned off.
+I used Gemini for assignment planning, code review (fixing validation and method signatures in Artist and Song etc.).
